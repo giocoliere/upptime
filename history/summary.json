@@ -43,11 +43,11 @@
     "icon": "https://giocoliere.dev/assets/img/logo.png",
     "slug": "giocoliere-links",
     "status": "up",
-    "uptime": "60.00%",
+    "uptime": "60.02%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "47.01%",
+    "uptimeYear": "47.06%",
     "time": 1749,
     "timeDay": 1474,
     "timeWeek": 1331,
@@ -246,7 +246,6 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
       "2026-07-21": 64,
       "2026-07-20": 3,
       "2026-08-18": 21,
@@ -385,7 +384,7 @@
     "timeDay": 162,
     "timeWeek": 144,
     "timeMonth": 149,
-    "timeYear": 153,
+    "timeYear": 152,
     "dailyMinutesDown": {
       "2026-09-21": 10,
       "2026-09-20": 1440,
@@ -399,16 +398,16 @@
     "url": "https://creeperhub.net/otakuforge",
     "icon": "https://icons.duckduckgo.com/ip3/creeperhub.net.ico",
     "slug": "otakuforge",
-    "status": "down",
-    "uptime": "98.18%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "96.97%",
-    "uptimeMonth": "98.51%",
-    "uptimeYear": "97.34%",
-    "time": 1054,
-    "timeDay": 1372,
-    "timeWeek": 1462,
-    "timeMonth": 1470,
+    "status": "up",
+    "uptime": "98.15%",
+    "uptimeDay": "83.18%",
+    "uptimeWeek": "94.57%",
+    "uptimeMonth": "97.96%",
+    "uptimeYear": "97.30%",
+    "time": 1055,
+    "timeDay": 1239,
+    "timeWeek": 1422,
+    "timeMonth": 1458,
     "timeYear": 1127,
     "dailyMinutesDown": {
       "2026-04-21": 127,
@@ -470,7 +469,8 @@
       "2026-09-17": 148,
       "2026-12-17": 347,
       "2026-12-20": 305,
-      "2026-12-25": 0
+      "2026-12-26": 108,
+      "2026-12-25": 134
     }
   },
   {
@@ -488,7 +488,7 @@
     "timeDay": 185,
     "timeWeek": 212,
     "timeMonth": 186,
-    "timeYear": 228,
+    "timeYear": 227,
     "dailyMinutesDown": {
       "2026-06-28": 63
     }
